@@ -7,6 +7,7 @@
 </div>
 
 ## About me
+* 🎓 Programming student at WE School of Applied Technology.
 * 💻 Full Stack Developer in Progress.
 * 🐍 Working with Python, PHP, Laravel, React, and Node.js.
 * 🧠 Interested in OOP, Data Structures, and Database Design.
