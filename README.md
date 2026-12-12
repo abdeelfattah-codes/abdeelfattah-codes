@@ -7,11 +7,11 @@
 </div>
 
 ## About me
-
-- Computer science student in Ismailia, Egypt.
-- I build with **Python**, **PHP (Laravel)**, **React** and **Node.js**, and I also write **Java**.
-- I care about **OOP**, **data structures** and **database design**, and I learn by building small real projects.
-- Right now I am going deeper into full-stack web development.
+* 💻 Full Stack Developer in Progress.
+* 🐍 Working with Python, PHP, Laravel, React, and Node.js.
+* 🧠 Interested in OOP, Data Structures, and Database Design.
+* 🚀 Building real projects and learning new technologies every day.
+* 📍 Ismailia, Egypt.
 
 ## Skills
 
